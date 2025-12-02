@@ -7,7 +7,7 @@ import "./Navbar.css";
     return(
     <nav className="navbar">
         <div className="nav-left">
-            <h2 className="logo">Swati Bandaru</h2>
+            <h2 className="logo">Swati Magapu</h2>
         </div>
        <ul>
         <li><Link to="/">Home</Link></li>

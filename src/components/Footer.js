@@ -1,10 +1,12 @@
 import React from "react";
+import './Footer.css';
 
 export default function(){
     return(
-        <footer className="footer">
-            <p>@Swati Bandaru.<a href="mailto:swatibandaru09@gmail.com">Email</a></p>
+        <div className="App-footer">
+        <footer>
+            <p>@Swati Magapu.<a href="mailto:swatimagapu786@gmail.com">Email</a></p>
         </footer>
-
+        </div>
     );
 }

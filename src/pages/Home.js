@@ -16,7 +16,7 @@ function Home() {
        </div>
       
        <div className="contact-info">
-          <p>📧 swatibandaru09@gmail.com</p>
+          <p>📧 swatimagapu786@gmail.com</p>
           <p>📞 +91 9182012061</p>
         </div>
 
