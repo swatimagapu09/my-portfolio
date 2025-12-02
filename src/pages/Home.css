@@ -1,0 +1,43 @@
+.home-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 60px;
+}
+
+.home-left {
+  width: 50%;
+}
+
+.home-left h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.home-left h3 {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.home-left p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.contact-info {
+    margin-top: 25px;
+    font-size: 18px;
+    
+}
+
+.home-right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 300px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
